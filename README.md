@@ -1,5 +1,4 @@
-# Miracle
-Data Analyst- Power BI, Excel and SQL
+
 # 👋 Hi, I'm Miracle Iwunze Obinna
 
 ### Data Analyst | Power BI · Excel · SQL · Python
@@ -56,7 +55,7 @@ modelling to building professional dashboards and KPI reports.
 ---
 
 ## 📂 Portfolio
-🌐 **Live Portfolio:** [iwunze-miracle.github.io](https://https://miracle-iwunze-data-analysis-porfolio.netlify.app/)
+🌐 **Live Portfolio:** [https://miracle-iwunze-data-analysis-porfolio.netlify.app](https://https://miracle-iwunze-data-analysis-porfolio.netlify.app/)
 
 ---
 
