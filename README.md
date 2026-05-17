@@ -56,7 +56,7 @@ modelling to building professional dashboards and KPI reports.
 ---
 
 ## 📂 Portfolio
-🌐 **Live Portfolio:** [iwunze-miracle.github.io](https://iwunze-miracle.github.io)
+🌐 **Live Portfolio:** [iwunze-miracle.github.io](https://https://miracle-iwunze-data-analysis-porfolio.netlify.app/)
 
 ---
 
